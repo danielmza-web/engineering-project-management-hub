@@ -1,0 +1,329 @@
+:root {
+  --md-text-font: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --md-code-font: ui-monospace, Consolas, monospace;
+}
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #152e34;
+  --md-accent-fg-color: #086958;
+  --md-typeset-a-color: #075d4f;
+  --study-surface: #edf5f2;
+  --study-line: #b6ccc5;
+  --study-accent: #186d60;
+  --study-critical: #ac542d;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #142a30;
+  --md-accent-fg-color: #8cddc6;
+  --md-typeset-a-color: #9ce6cf;
+  --study-surface: #232f35;
+  --study-line: #516971;
+  --study-accent: #72c4b0;
+  --study-critical: #e9a47e;
+}
+
+.md-typeset h1 {
+  color: var(--md-default-fg-color);
+  font-weight: 720;
+  letter-spacing: -.037em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.md-typeset h2 {
+  border-top: 1px solid var(--study-line);
+  padding-top: .75em;
+}
+
+.md-typeset caption {
+  text-align: left;
+  font-weight: 650;
+  padding-bottom: .45rem;
+}
+
+.md-typeset abbr[title] {
+  cursor: help;
+}
+
+.md-typeset ol.study-flow:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+  gap: .45rem;
+  margin: 1.15rem 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset ol.study-flow > li {
+  background: var(--study-surface);
+  border: 1px solid var(--study-line);
+  border-top: 3px solid var(--study-accent);
+  border-radius: .24rem;
+  margin: 0;
+  padding: .65rem;
+}
+
+.study-flow a {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+.study-flow span {
+  display: block;
+  margin-top: .2rem;
+  font-size: .73rem;
+  line-height: 1.42;
+}
+
+.relationship,
+.network-example {
+  align-items: center;
+  background: var(--study-surface);
+  border: 1px solid var(--study-line);
+  border-radius: .35rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .32rem;
+  margin: 1rem 0;
+  padding: .6rem;
+}
+
+.relationship strong,
+.network-example > span:not([aria-hidden]),
+.network-branch b {
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--study-line);
+  border-radius: .2rem;
+  padding: .22rem .45rem;
+}
+
+.network-example {
+  font-size: .69rem;
+}
+
+.network-example > span.network-branch {
+  background: transparent;
+  border: 0;
+  display: grid;
+  gap: .15rem;
+  padding: 0;
+}
+
+.baseline-bars {
+  display: grid;
+  gap: .35rem;
+  font-size: .72rem;
+}
+
+.baseline-bars > div {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 2.4rem minmax(0, 1fr) 3.25rem;
+  gap: .4rem;
+}
+
+.baseline-bars i {
+  background: linear-gradient(90deg, var(--study-accent) var(--width), var(--study-surface) var(--width));
+  border: 1px solid var(--study-line);
+  border-radius: .15rem;
+  height: .58rem;
+}
+
+.md-typeset .lab {
+  border: 1px solid var(--study-line);
+  border-top: 3px solid var(--study-accent);
+  border-radius: .35rem;
+  background: var(--study-surface);
+  padding: clamp(.55rem, 3vw, 1rem);
+  margin: 1rem 0 1.5rem;
+}
+
+.lab label {
+  font-size: .72rem;
+}
+
+.duration-fields,
+.value-fields {
+  display: grid;
+  align-items: end;
+  gap: .5rem;
+}
+
+.duration-fields {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 6rem), 1fr));
+}
+
+.value-fields {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.5rem), 1fr));
+}
+
+.lab input[type="number"] {
+  display: block;
+  width: 100%;
+  min-height: 2rem;
+  padding: .25rem .4rem;
+  margin-top: .16rem;
+  border: 1px solid var(--study-line);
+  border-radius: .16rem;
+  color: var(--md-default-fg-color);
+  background: var(--md-default-bg-color);
+  font-variant-numeric: tabular-nums;
+}
+
+.lab input[type="radio"] {
+  appearance: auto;
+  margin: 0 .15rem 0 0;
+  vertical-align: middle;
+}
+
+.lab input:focus-visible,
+.lab button:focus-visible {
+  outline: 2px solid var(--study-accent);
+  outline-offset: 3px;
+}
+
+.lab button {
+  min-height: 2rem;
+  padding: .25rem .55rem;
+  border: 1px solid var(--study-accent);
+  border-radius: .18rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.lab-controls > button,
+.reset-risk {
+  margin-top: .55rem;
+}
+
+.lab-summary {
+  font-weight: 700;
+}
+
+.timeline {
+  display: grid;
+  gap: .16rem;
+  margin: .55rem 0 .8rem;
+}
+
+.timeline-row {
+  display: grid;
+  align-items: center;
+  grid-template-columns: .8rem minmax(0, 1fr) 2.15rem;
+  gap: .32rem;
+  font-size: .67rem;
+}
+
+.timeline-track {
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--study-line);
+  height: .48rem;
+  position: relative;
+}
+
+.timeline-track span {
+  position: absolute;
+  left: var(--start);
+  width: var(--width);
+  height: 100%;
+  background: var(--study-accent);
+}
+
+.is-critical .timeline-track span {
+  background: var(--study-critical);
+}
+
+.lab-table {
+  overflow: auto;
+}
+
+.lab-table table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: .68rem;
+}
+
+.lab-table th,
+.lab-table td {
+  padding: .25rem;
+  border-bottom: 1px solid var(--study-line);
+  text-align: left;
+}
+
+.evm-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 6.7rem), 1fr));
+  gap: .35rem;
+}
+
+.evm-results > div {
+  padding: .5rem;
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--study-line);
+  border-radius: .18rem;
+  overflow-wrap: anywhere;
+}
+
+.evm-results dt {
+  font-size: .68rem;
+}
+
+.md-typeset .evm-results dd {
+  font-weight: 700;
+  margin: 0;
+}
+
+.lab [hidden] {
+  display: none;
+}
+
+.risk-target {
+  border: 0;
+  margin: 0 0 .5rem;
+  padding: 0;
+}
+
+.risk-target legend {
+  font-weight: 650;
+}
+
+.risk-target label {
+  margin-right: .55rem;
+}
+
+.risk-matrix {
+  max-width: 20rem;
+  table-layout: fixed;
+}
+
+.risk-matrix th,
+.risk-matrix td {
+  text-align: center;
+  padding: .14rem;
+}
+
+.risk-matrix th:first-child {
+  width: 4.05rem;
+}
+
+.risk-matrix button {
+  width: 100%;
+  padding: .22rem .05rem;
+  color: #242323;
+  border-color: transparent;
+}
+
+.risk-matrix .rating-low { background: #d3eadc; }
+.risk-matrix .rating-moderate { background: #f0e2b9; }
+.risk-matrix .rating-serious { background: #efc7a6; }
+.risk-matrix .rating-high { background: #efaca5; }
+
+.risk-matrix button[aria-pressed="true"] {
+  border-color: #242323;
+  box-shadow: inset 0 0 0 1px #242323;
+  text-decoration: underline;
+}

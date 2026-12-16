@@ -1,0 +1,64 @@
+site_name: Engineering Project Management Hub
+site_url: https://pm.dazu.xyz/
+site_description: An English study guide to engineering project management, with visual explanations, worked calculations and an original industrial vision case.
+
+theme:
+  name: material
+  language: en
+  font: false
+  icon:
+    logo: material/source-branch
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Use dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Use light mode
+
+plugins:
+  - search:
+      lang: en
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+extra_css:
+  - assets/guide.css
+extra_javascript:
+  - assets/labs.js
+
+nav:
+  - Start here: index.md
+  - Study guide:
+      - Foundations and organization: guide/foundations.md
+      - Stakeholders and initiation: guide/initiation.md
+      - Scope and work breakdown: guide/scope.md
+      - Schedule and critical path: guide/schedule.md
+      - Cost estimating and baselines: guide/cost.md
+      - Performance, change and closure: guide/performance.md
+      - Risk management: guide/risk.md
+      - Quality management: guide/quality.md
+      - Resources and procurement: guide/resources-procurement.md
+  - Industrial vision case: case.md
+  - Course map and sources: course-map.md
